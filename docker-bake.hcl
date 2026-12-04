@@ -1,6 +1,6 @@
 variable "VERSION" {
-  # renovate: datasource=repology depName=alpine_3_24/proftpd
-  default = "1.3.9e-r1"
+  # renovate: datasource=repology depName=alpine_3_25/proftpd
+  default = "1.3.9f-r1"
 }
 
 group "default" {
